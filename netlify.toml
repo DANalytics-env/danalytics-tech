@@ -1,0 +1,15 @@
+# netlify.toml: tells Netlify how to publish this site.
+# There's no build step. Netlify serves the files in site/ as they are.
+[build]
+  publish = "site"
+  command = ""
+
+# Security headers: small settings that tell browsers to be strict.
+# They cost nothing and earn a better grade on security scanners.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "DENY"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), interest-cohort=()"

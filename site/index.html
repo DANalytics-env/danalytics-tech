@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DANalytics.tech · Free little apps that make your data beautiful</title>
+<meta name="description" content="Free apps with no accounts, ads, or subscriptions. Each one collects useful data for you, keeps it on your device, and shows it back in ways you haven't seen before.">
+<meta name="theme-color" content="#0B416B">
+<link rel="icon" href="brand/danalytics-mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<!-- Shown when someone shares the link in a text or on social media. -->
+<meta property="og:title" content="DANalytics.tech">
+<meta property="og:description" content="Free little apps that turn your everyday data into something beautiful. No accounts, no ads, never shared.">
+<meta property="og:url" content="https://danalytics.tech/">
+<meta property="og:type" content="website">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ======================= TOP BAR ======================= -->
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="wordmark" href="#top" aria-label="DANalytics.tech home">
+      <img src="brand/danalytics-mark.svg" alt="" width="40" height="32">
+      <span><b class="w1">DANalytics</b><b class="w2">.tech</b></span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#apps">Apps</a>
+      <a href="#promise">Promise</a>
+      <a href="#story">Story</a>
+      <a href="#idea" class="nav-cta">Have an idea?</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ======================= HERO ======================= -->
+<!-- The moving lines behind the headline are drawn by site.js from made-up
+     numbers. They're there to show the promise ("made beautiful"), not tell it. -->
+<section class="hero" id="top">
+  <svg class="hero-art" id="heroArt" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="wrap hero-in">
+    <p class="kicker">Free apps · No accounts · No ads · Never shared</p>
+    <h1>Free little apps that turn your everyday data into something&nbsp;beautiful.</h1>
+    <p class="lede">Disc golf rounds, word game nights, family recipes. Built by a river scientist who can't stop graphing things, for people who'd like to see their own life a little more clearly.</p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#apps">See the apps</a>
+      <a class="btn btn-ghost" href="#idea">Have an idea? Let's build it</a>
+    </div>
+    <p class="hero-count"><span class="gold-num" id="liveCount">1</span> app live, <span id="shopCount">3</span> in the workshop</p>
+  </div>
+</section>
+
+<!-- ======================= APPS ======================= -->
+<section class="section" id="apps">
+  <div class="wrap">
+    <h2>The apps</h2>
+    <p class="section-lede">Each one is free, runs in your browser or installs on your phone, and keeps your data on your device.</p>
+
+    <!-- Featured live app. To add another live app, copy this <article>. -->
+    <article class="app-feature">
+      <img class="app-icon-lg" src="img/chaingang.png" alt="Chain Gang app icon" width="120" height="120">
+      <div class="app-body">
+        <p class="status status-live"><span aria-hidden="true">✔</span> Live</p>
+        <h3><span class="w1">Chain</span> <span class="w2">Gang</span></h3>
+        <p class="app-tag">The disc golf scorecard that thinks like a data scientist.</p>
+        <ul class="app-points">
+          <li><b>Mark every throw</b> with GPS and see where your drives really land, as a heat map.</li>
+          <li><b>Strokes gained</b>, the stat the pros use, worked out from your own rounds.</li>
+          <li><b>Scan to sync.</b> Your whole group keeps one card by passing a QR code, no internet needed.</li>
+          <li><b>Build any course,</b> share it with friends, and play it offline.</li>
+        </ul>
+        <div class="app-actions">
+          <a class="btn btn-primary" href="https://chaingang.danalytics.tech/">Open Chain Gang</a>
+          <span class="muted small">Free. Donate once if you love it, never a subscription.</span>
+        </div>
+      </div>
+    </article>
+
+    <h3 class="sub-h">In the workshop</h3>
+    <div class="app-grid">
+      <article class="app-card">
+        <img class="app-icon" src="img/tally.png" alt="" width="56" height="56">
+        <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
+        <h4>Tally</h4>
+        <p>A word game scorecard with a bonus square calculator, head-to-head records, and streaks that keep the bragging rights honest.</p>
+      </article>
+      <article class="app-card">
+        <img class="app-icon" src="img/jarvis.svg" alt="" width="56" height="56">
+        <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
+        <h4>Jarvis</h4>
+        <p>An offline survival guide and home hub that keeps working when the internet doesn't, with a "How ready are we?" dashboard.</p>
+      </article>
+      <article class="app-card">
+        <img class="app-icon" src="img/tableshed.svg" alt="" width="56" height="56">
+        <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
+        <h4><span class="w1">Table</span><span class="w2">shed</span></h4>
+        <p>Family recipes on a family tree. Grandma's card stays the original, and every household keeps its own version.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= PROMISE ======================= -->
+<section class="section section-tint" id="promise">
+  <div class="wrap">
+    <p class="kicker kicker-dark">The promise behind every app</p>
+    <h2 class="promise-line">Your data, collected for you, never shared, made&nbsp;beautiful.</h2>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-ico" aria-hidden="true">📈</div>
+        <h3>Collected for you</h3>
+        <p>Each app looks for the useful signal hiding in what you already do, and quietly saves it so you don't have to.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-ico" aria-hidden="true">🔒</div>
+        <h3>Never shared</h3>
+        <p>No accounts, no ads, no trackers. Your data lives on your device. It leaves only when you choose to send it.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-ico" aria-hidden="true">🎨</div>
+        <h3>Made beautiful</h3>
+        <p>Maps, heat maps, race charts, forecasts. Views that make you stop and say "I never thought of it that way."</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-ico" aria-hidden="true">🎁</div>
+        <h3>Free, for real</h3>
+        <p>No subscriptions and no paywalls. If an app makes your day better, a one-time donation keeps the lights on.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= STORY ======================= -->
+<!-- DRAFT: Dan, rewrite this in your own words. Keep it short and warm. -->
+<section class="section" id="story">
+  <div class="wrap story">
+    <div class="story-text">
+      <h2>Hi, I'm Dan.</h2>
+      <p>I spent twelve years with the U.S. Geological Survey measuring rivers: in floods, in ice, from cableways, with my boots wet. That work taught me one thing I can't shake. Data you collect carefully, then actually look at, changes what you see.</p>
+      <p>So I started pointing that habit at everything else. My disc golf rounds. Our family's game nights. Grandma's recipe box. Each became a little app, and each one showed me something I'd never noticed.</p>
+      <p>These apps are free because I'd rather you use them than pay for them. If one sparks an idea of your own, that's the whole point. Tell me about it.</p>
+      <p class="story-pro">By day, I build environmental data systems for watershed groups, tribes, and schools at <a href="https://danalyticsenv.com/">DANalytics Environmental</a>. This site is where the fun projects live.</p>
+    </div>
+    <ol class="steps" aria-label="How a custom app happens">
+      <li><span class="step-n">1</span><div><b>You have an idea.</b> "I wish I could see…" is a perfect start.</div></li>
+      <li><span class="step-n">2</span><div><b>We sketch it.</b> What data it collects and how it shows it back to you.</div></li>
+      <li><span class="step-n">3</span><div><b>I build it.</b> A real app, yours to use, with your data kept private.</div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ======================= IDEA FORM ======================= -->
+<!-- Netlify Forms: Netlify finds this form when the site deploys (because of
+     data-netlify="true") and emails each message to the address set in the
+     Netlify dashboard. The email address is never in this code.
+     The hidden "subject" field sets the email subject line, for Gmail filters. -->
+<section class="section section-navy" id="idea">
+  <div class="wrap idea">
+    <div class="idea-intro">
+      <h2>Have an idea? Let's build it.</h2>
+      <p>Got an idea for one of these apps, or a whole new app you'd love to see? Something in your work or hobby that deserves a better way to see its data? Send it over. I read every one.</p>
+      <p class="small">This form sends only what you type here. Nothing else, ever.</p>
+    </div>
+    <form class="idea-form" name="ideas" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="ideas">
+      <input type="hidden" name="subject" value="[DANalytics.tech] Idea">
+      <p hidden><label>Leave this empty <input name="bot-field"></label></p>
+
+      <fieldset class="kind">
+        <legend>What kind of idea?</legend>
+        <label><input type="radio" name="kind" value="New app" checked> 🚀 A new app</label>
+        <label><input type="radio" name="kind" value="Make an app better"> 💡 Make an app better</label>
+        <label><input type="radio" name="kind" value="Custom work"> 🤝 Something for my work</label>
+      </fieldset>
+
+      <label class="fld">Your idea
+        <textarea name="message" rows="5" maxlength="3000" required placeholder="I wish I could see…"></textarea>
+      </label>
+      <div class="fld-row">
+        <label class="fld">Your name <span class="opt">(optional)</span>
+          <input name="name" maxlength="80" autocomplete="name">
+        </label>
+        <label class="fld">Email, if you'd like a reply <span class="opt">(optional)</span>
+          <input name="email" type="email" maxlength="120" autocomplete="email">
+        </label>
+      </div>
+      <button class="btn btn-gold" type="submit">Send my idea</button>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="footer">
+  <div class="wrap footer-in">
+    <img class="powered" src="brand/powered-by-danalytics.svg" alt="Powered by DANalytics" width="243" height="42">
+    <p class="small muted">This site has no trackers, no cookies, and no ads. · <a href="https://danalyticsenv.com/">DANalytics Environmental</a> · Carson City, Nevada</p>
+  </div>
+</footer>
+
+<script src="site.js" defer></script>
+</body>
+</html>

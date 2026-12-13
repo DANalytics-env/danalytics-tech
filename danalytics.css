@@ -1,0 +1,99 @@
+/* danalytics.css ----------------------------------------------------------
+   The shared DANalytics look for every app: brand color tokens, the
+   "Powered by DANalytics" footer, the privacy note, status tags and the
+   gold "win" style.
+
+   MASTER COPY: ~/Projects/DANalytics-standards/css/danalytics.css
+   Each app gets a copy in its www/ folder from use_danalytics_standards().
+   Don't edit the copy inside an app. Edit the master, then re-run
+   use_danalytics_standards() in each app. Anything that belongs to one
+   product goes in that product's own www/<product>.css.
+
+   Color rules:
+   - Navy and blues carry the brand. Green means growth and "good".
+   - Orange means "look here" or a warning. Red means a problem.
+   - Gold is the warm accent: wins (a goal hit, a badge earned), the one
+     key number on a page, and logo art. Use it sparingly. Never use
+     gold, yellow or amber for a warning or a problem.
+   - Status color always comes with an icon and a word, never color alone.
+   ------------------------------------------------------------------------- */
+
+:root {
+  --dan-navy:       #0B416B;
+  --dan-blue-deep:  #0F4F7C;
+  --dan-blue:       #1F78B4;
+  --dan-blue-light: #3FA7DD;
+  --dan-green:      #72AE5A;   /* fills, bars, icons */
+  --dan-green-ink:  #4E7A50;   /* green text on white */
+  --dan-warn:       #fa6e00;   /* orange fills */
+  --dan-warn-ink:   #b8480a;   /* orange text or icons on white */
+  --dan-crit:       #dc3c3d;
+  --dan-gold-1:     #FFD76A;   /* wins and key highlights */
+  --dan-gold-2:     #F2A93B;   /* wins and key highlights */
+  --dan-gold-ink:   #a86b00;   /* gold text or small icons on white */
+  --dan-ink:        #191919;
+  --dan-ink2:       #5f6b76;
+  --dan-grid:       #e3e8ee;
+  --dan-glacier:    #eef5fc;   /* soft blue panel background */
+  --dan-bg:         #f9f9f9;
+}
+
+/* ---- Navbar: deep navy bar with white links ---- */
+/* bslib sets its own navbar color with !important, so this selector has to
+   be a little more specific than bslib's to win. */
+body .navbar.navbar-default, body .navbar {
+  background-color: var(--dan-navy) !important; background-image: none !important;
+}
+/* The phone menu button: make its lines white on the navy bar. Older and
+   newer bslib versions draw the button differently, so both are covered. */
+.navbar .navbar-toggler, .navbar .navbar-toggle { border-color: rgba(255, 255, 255, 0.5); }
+.navbar .navbar-toggler-icon, .navbar .navbar-toggle .icon-bar { filter: invert(1) brightness(2); }
+.navbar .nav-link, .navbar .navbar-brand { color: #ffffff !important; }
+.navbar .nav-link { opacity: 0.8; }
+.navbar .nav-link.active, .navbar .nav-link:hover { opacity: 1; }
+.navbar .nav-link.active { border-bottom: 3px solid var(--dan-green); }
+.dan-brand { display: inline-flex; align-items: center; gap: 0.6rem; font-weight: 700; }
+.dan-brand img { height: 40px; width: auto; display: block; }
+
+/* ---- Privacy note in the navbar ---- */
+.dan-private { color: #cfe0f5; font-size: 0.85rem; white-space: nowrap; }
+
+/* ---- Hero banner: the big headline area at the top of a page ---- */
+.dan-hero {
+  background: linear-gradient(120deg, var(--dan-navy), var(--dan-blue));
+  color: #ffffff; border-radius: 1rem; padding: 1.75rem 2rem; margin: 1rem 0;
+}
+.dan-hero h1 { font-weight: 800; letter-spacing: -0.01em; margin-bottom: 0.4rem; }
+.dan-hero p { opacity: 0.9; margin-bottom: 0; max-width: 46rem; }
+
+/* ---- Cards: white, soft border, rounded ---- */
+.card { border: 1px solid var(--dan-grid); border-radius: 0.9rem; }
+.card-header { background: #ffffff; font-weight: 600; border-bottom: 1px solid var(--dan-grid); }
+
+/* ---- Status tags: icon + word, made by status_tag() in R ---- */
+.dan-status { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.9rem; }
+.dan-status-good i { color: var(--dan-green-ink); }
+.dan-status-warn i { color: var(--dan-warn-ink); }
+.dan-status-crit i { color: var(--dan-crit); }
+
+/* ---- Wins: gold means good news ---- */
+.dan-win { color: var(--dan-gold-ink); font-weight: 700; }
+.dan-win-badge {
+  display: inline-flex; align-items: center; gap: 0.35rem;
+  background: linear-gradient(135deg, var(--dan-gold-1), var(--dan-gold-2));
+  color: #3d2a00; border-radius: 999px; padding: 0.2rem 0.75rem; font-weight: 700;
+}
+
+/* ---- Big numbers for headline stats ---- */
+.dan-big-number { font-size: 2.4rem; font-weight: 800; line-height: 1.1; color: var(--dan-navy); }
+.dan-muted { color: var(--dan-ink2); }
+
+/* ---- Footer: "Powered by DANalytics" fine print on every page ---- */
+.dan-footer { text-align: center; padding: 2rem 0 1.25rem; }
+.dan-powered { height: 30px; width: auto; opacity: 0.9; }
+
+/* ---- Phones: hide the privacy note text, keep the lock ---- */
+@media (max-width: 576px) {
+  .dan-private .dan-private-text { display: none; }
+  .dan-hero { padding: 1.25rem; }
+}
