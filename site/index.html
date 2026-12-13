@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DANalytics.tech · Free little apps that make your data beautiful</title>
-<meta name="description" content="Free apps with no accounts, ads, or subscriptions. Each one collects useful data for you, keeps it on your device, and shows it back in ways you haven't seen before.">
+<meta name="description" content="Free apps with no accounts, ads, subscriptions, or credit cards. Each one collects useful data for you, keeps it on your device, and shows it back in ways you haven't seen before.">
 <meta name="theme-color" content="#0B416B">
 <link rel="icon" href="brand/danalytics-mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -30,6 +30,7 @@
       <a href="#apps">Apps</a>
       <a href="#promise">Promise</a>
       <a href="#story">Story</a>
+      <a href="#fund">Fund one</a>
       <a href="#idea" class="nav-cta">Have an idea?</a>
     </nav>
   </div>
@@ -43,7 +44,7 @@
 <section class="hero" id="top">
   <svg class="hero-art" id="heroArt" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
   <div class="wrap hero-in">
-    <p class="kicker">Free apps · No accounts · No ads · Never shared</p>
+    <p class="kicker">Free apps · No accounts · No cards · Never shared</p>
     <h1>Free little apps that turn your everyday data into something&nbsp;beautiful.</h1>
     <p class="lede">Disc golf rounds, word game nights, family recipes. Built by a river scientist who can't stop graphing things, for people who'd like to see their own life a little more clearly.</p>
     <div class="hero-cta">
@@ -128,28 +129,98 @@
       <div class="pillar">
         <div class="pillar-ico" aria-hidden="true">🎁</div>
         <h3>Free, for real</h3>
-        <p>No subscriptions and no paywalls. If an app makes your day better, a one-time donation keeps the lights on.</p>
+        <p>No subscriptions, no paywalls, and no card on file. Ever. If an app makes your day better, a <a href="#tip">one-time tip</a> keeps the lights on.</p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ======================= STORY ======================= -->
-<!-- DRAFT: Dan, rewrite this in your own words. Keep it short and warm. -->
+<!-- Dan's story: why these apps exist. Edit freely, it's your voice. -->
 <section class="section" id="story">
   <div class="wrap story">
     <div class="story-text">
-      <h2>Hi, I'm Dan.</h2>
+      <h2>Hi, I'm Dan. I got tired of renting my own life back.</h2>
       <p>I spent twelve years with the U.S. Geological Survey measuring rivers: in floods, in ice, from cableways, with my boots wet. That work taught me one thing I can't shake. Data you collect carefully, then actually look at, changes what you see.</p>
-      <p>So I started pointing that habit at everything else. My disc golf rounds. Our family's game nights. Grandma's recipe box. Each became a little app, and each one showed me something I'd never noticed.</p>
-      <p>These apps are free because I'd rather you use them than pay for them. If one sparks an idea of your own, that's the whole point. Tell me about it.</p>
+      <p>Then I'd come home and open my phone. A monthly fee to see my own budget. A credit card "just to start the free trial." A budget app that wanted my bank login so it could read every purchase I've ever made. Every app wanted an account, a password, a card on file, and a slice of my data. Then a reminder email when I forgot to cancel.</p>
+      <p>I'm sick of it. And it feels riskier than it used to. AI has made scams sharper and fake emails harder to spot, and more companies want to feed whatever we hand them into their own systems. Every place that holds my card number or my bank login is one more place that can leak it. The fewer, the better I sleep.</p>
+      <p><b>So now I build my own, and I'm sharing them.</b> Every app on this site is free. It runs on your phone or computer and keeps your data right there. No account to make, no card to enter, no bank to link, no subscription to cancel. Delete the app and your data goes with it, because it was never anywhere else.</p>
+      <p>If one of them sparks an idea of your own, that's the whole point. Tell me about it.</p>
       <p class="story-pro">By day, I build environmental data systems for watershed groups, tribes, and schools at <a href="https://danalyticsenv.com/">DANalytics Environmental</a>. This site is where the fun projects live.</p>
     </div>
-    <ol class="steps" aria-label="How a custom app happens">
-      <li><span class="step-n">1</span><div><b>You have an idea.</b> "I wish I could see…" is a perfect start.</div></li>
-      <li><span class="step-n">2</span><div><b>We sketch it.</b> What data it collects and how it shows it back to you.</div></li>
-      <li><span class="step-n">3</span><div><b>I build it.</b> A real app, yours to use, with your data kept private.</div></li>
+    <aside class="no-list" aria-labelledby="nolist-h">
+      <h3 id="nolist-h">What these apps will never ask you for</h3>
+      <ul>
+        <li><span aria-hidden="true">✕</span> A credit or debit card</li>
+        <li><span aria-hidden="true">✕</span> Your bank login</li>
+        <li><span aria-hidden="true">✕</span> An account or password</li>
+        <li><span aria-hidden="true">✕</span> A subscription</li>
+        <li><span aria-hidden="true">✕</span> Permission to sell or share your data</li>
+      </ul>
+      <p class="small muted">If an app ever does, it isn't one of mine.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ======================= FUND ONE (crowd ideas + crowd funding) =======================
+     How it works: people send ideas with the form below. Dan posts the best
+     ones here. Anyone can chip in toward one. When it's funded, it gets built
+     and released free for everyone.
+     To update a bar: change data-raised and data-goal (plain numbers, dollars).
+     site.js reads them and sets the bar width and the "$x of $y" text. -->
+<section class="section section-tint" id="fund">
+  <div class="wrap">
+    <p class="kicker kicker-dark">Crowd-sourced ideas · Crowd-funded apps</p>
+    <h2>You pick what gets built next.</h2>
+    <p class="section-lede">The best app ideas come from you. Send one in, and the ones people want most land on this board. Chip in toward the one you'd use. When an idea is funded, I build it and release it <b>free for everyone</b>. Funded by a few, free for all.</p>
+    <ol class="how3" aria-label="How funding works">
+      <li><span class="step-n">1</span><div><b>Suggest it.</b> Use the idea form. "I wish I could see…" is a perfect start.</div></li>
+      <li><span class="step-n">2</span><div><b>Back it.</b> Tip toward an idea on the board. Put its name in the note.</div></li>
+      <li><span class="step-n">3</span><div><b>Everyone gets it.</b> Funded ideas get built and shared free, with backers thanked by name if they'd like.</div></li>
     </ol>
+    <!-- PLACEHOLDER ideas and goals: Dan, replace with real ideas and amounts. -->
+    <div class="app-grid fund-grid">
+      <article class="fund-card" data-raised="0" data-goal="0">
+        <p class="status status-shop">On the board</p>
+        <h4>IDEA NAME</h4>
+        <p>One or two sentences on what it does and who it helps.</p>
+        <div class="bar" aria-hidden="true"><span></span></div>
+        <p class="fund-num small"><b class="raised">$0</b> of <span class="goal">$GOAL</span></p>
+        <a class="btn btn-primary btn-sm" href="#tip">Back this idea</a>
+      </article>
+      <article class="fund-card" data-raised="0" data-goal="0">
+        <p class="status status-shop">On the board</p>
+        <h4>IDEA NAME</h4>
+        <p>One or two sentences on what it does and who it helps.</p>
+        <div class="bar" aria-hidden="true"><span></span></div>
+        <p class="fund-num small"><b class="raised">$0</b> of <span class="goal">$GOAL</span></p>
+        <a class="btn btn-primary btn-sm" href="#tip">Back this idea</a>
+      </article>
+      <article class="fund-card fund-card-new">
+        <h4>Your idea here</h4>
+        <p>Nothing on the board you'd use? Tell me what you wish existed.</p>
+        <a class="btn btn-outline btn-sm" href="#idea">Suggest an idea</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= TIP JAR =======================
+     Tips go through Venmo or Stripe, so no card number ever touches this site.
+     PLACEHOLDERS: replace VENMO-HANDLE and STRIPE-PAYMENT-LINK before going live. -->
+<section class="section" id="tip">
+  <div class="wrap tip">
+    <div>
+      <p class="kicker kicker-dark">Totally optional</p>
+      <h2>Love an app? Leave a tip.</h2>
+      <p>Everything here is free and stays free. Nothing unlocks when you tip, and nobody gets nagged. If an app saved you time or made you smile, a one-time tip covers hosting and keeps new apps coming. Want it to go toward an idea on the board? Put the idea's name in the note.</p>
+      <p class="small muted">Tips are handled by Venmo or Stripe, so your card never touches this site and I never see your card number. DANalytics isn't a charity, so tips aren't tax-deductible.</p>
+    </div>
+    <div class="tip-box">
+      <a class="btn btn-primary tip-btn" href="https://venmo.com/u/VENMO-HANDLE" rel="noopener">Tip with Venmo <span class="tip-sub">@VENMO-HANDLE</span></a>
+      <a class="btn btn-outline tip-btn" href="STRIPE-PAYMENT-LINK" rel="noopener">Tip with a card <span class="tip-sub">secure checkout by Stripe</span></a>
+      <p class="small muted">Pick any amount. One time, never recurring.</p>
+    </div>
   </div>
 </section>
 

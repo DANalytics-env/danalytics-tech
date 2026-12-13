@@ -121,3 +121,20 @@
     });
   }
 })();
+
+// ---- Funding bars on the "Fund one" board ----
+// Each card says data-raised="120" data-goal="500" (dollars). This turns
+// those two numbers into the bar width and the "$120 of $500" text, so
+// updating a card means editing two numbers in index.html.
+(function () {
+  const usd = n => "$" + Number(n).toLocaleString("en-US");
+  document.querySelectorAll(".fund-card[data-goal]").forEach(card => {
+    const raised = Number(card.dataset.raised) || 0;
+    const goal = Number(card.dataset.goal) || 0;
+    if (goal <= 0) return; // placeholder card: leave the text as written
+    const pct = Math.min(100, Math.round(raised / goal * 100));
+    card.querySelector(".bar span").style.width = pct + "%";
+    card.querySelector(".raised").textContent = usd(raised);
+    card.querySelector(".goal").textContent = usd(goal);
+  });
+})();
