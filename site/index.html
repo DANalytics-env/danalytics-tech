@@ -11,7 +11,12 @@
 <link rel="stylesheet" href="site.css">
 <!-- Shown when someone shares the link in a text or on social media. -->
 <meta property="og:title" content="DANalytics.tech">
-<meta property="og:description" content="Free little apps that turn your everyday data into something beautiful. No accounts, no ads, never shared.">
+<meta property="og:description" content="Free apps with no subscriptions, no accounts, and no credit card. Your data stays on your device.">
+<meta property="og:image" content="https://danalytics.tech/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="DANalytics.tech: Free apps. No subscriptions. No card. Ever.">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:url" content="https://danalytics.tech/">
 <meta property="og:type" content="website">
 </head>
@@ -74,6 +79,7 @@
           <li><b>Scan to sync.</b> Your whole group keeps one card by passing a QR code, no internet needed.</li>
           <li><b>Build any course,</b> share it with friends, and play it offline.</li>
         </ul>
+        <p class="nocard small"><span aria-hidden="true">✓</span> No account · No card · Data stays on your device</p>
         <div class="app-actions">
           <a class="btn btn-primary" href="https://chaingang.danalytics.tech/">Open Chain Gang</a>
           <span class="muted small">Free. Donate once if you love it, never a subscription.</span>
@@ -88,18 +94,21 @@
         <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
         <h4>Tally</h4>
         <p>A word game scorecard with a bonus square calculator, head-to-head records, and streaks that keep the bragging rights honest.</p>
+        <p class="nocard small"><span aria-hidden="true">✓</span> No account · No card · Data stays on your device</p>
       </article>
       <article class="app-card">
         <img class="app-icon" src="img/jarvis.svg" alt="" width="56" height="56">
         <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
         <h4>Jarvis</h4>
         <p>An offline survival guide and home hub that keeps working when the internet doesn't, with a "How ready are we?" dashboard.</p>
+        <p class="nocard small"><span aria-hidden="true">✓</span> No account · No card · Data stays on your device</p>
       </article>
       <article class="app-card">
         <img class="app-icon" src="img/tableshed.svg" alt="" width="56" height="56">
         <p class="status status-shop"><span aria-hidden="true">🔧</span> In the workshop</p>
         <h4><span class="w1">Table</span><span class="w2">shed</span></h4>
         <p>Family recipes on a family tree. Grandma's card stays the original, and every household keeps its own version.</p>
+        <p class="nocard small"><span aria-hidden="true">✓</span> No account · No card · Data stays on your device</p>
       </article>
     </div>
   </div>
@@ -179,8 +188,9 @@
       <li><span class="step-n">3</span><div><b>Everyone gets it.</b> Funded ideas get built and shared free, with backers thanked by name if they'd like.</div></li>
     </ol>
     <!-- PLACEHOLDER ideas and goals: Dan, replace with real ideas and amounts. -->
+    <!-- To post an idea: fill in a card below and delete the word hidden. -->
     <div class="app-grid fund-grid">
-      <article class="fund-card" data-raised="0" data-goal="0">
+      <article class="fund-card" data-raised="0" data-goal="0" hidden>
         <p class="status status-shop">On the board</p>
         <h4>IDEA NAME</h4>
         <p>One or two sentences on what it does and who it helps.</p>
@@ -188,7 +198,7 @@
         <p class="fund-num small"><b class="raised">$0</b> of <span class="goal">$GOAL</span></p>
         <a class="btn btn-primary btn-sm" href="#tip">Back this idea</a>
       </article>
-      <article class="fund-card" data-raised="0" data-goal="0">
+      <article class="fund-card" data-raised="0" data-goal="0" hidden>
         <p class="status status-shop">On the board</p>
         <h4>IDEA NAME</h4>
         <p>One or two sentences on what it does and who it helps.</p>
@@ -197,8 +207,8 @@
         <a class="btn btn-primary btn-sm" href="#tip">Back this idea</a>
       </article>
       <article class="fund-card fund-card-new">
-        <h4>Your idea here</h4>
-        <p>Nothing on the board you'd use? Tell me what you wish existed.</p>
+        <h4>The board opens soon</h4>
+        <p>The first ideas go up as they come in. Be one of them: tell me what you wish existed.</p>
         <a class="btn btn-outline btn-sm" href="#idea">Suggest an idea</a>
       </article>
     </div>
@@ -217,8 +227,10 @@
       <p class="small muted">Tips are handled by Venmo or Stripe, so your card never touches this site and I never see your card number. DANalytics isn't a charity, so tips aren't tax-deductible.</p>
     </div>
     <div class="tip-box">
-      <a class="btn btn-primary tip-btn" href="https://venmo.com/u/VENMO-HANDLE" rel="noopener">Tip with Venmo <span class="tip-sub">@VENMO-HANDLE</span></a>
-      <a class="btn btn-outline tip-btn" href="STRIPE-PAYMENT-LINK" rel="noopener">Tip with a card <span class="tip-sub">secure checkout by Stripe</span></a>
+      <a class="btn btn-primary tip-btn" href="https://venmo.com/u/VENMO-HANDLE" rel="noopener" hidden>Tip with Venmo <span class="tip-sub">@VENMO-HANDLE</span></a>
+      <a class="btn btn-outline tip-btn" href="STRIPE-PAYMENT-LINK" rel="noopener" hidden>Tip with a card <span class="tip-sub">secure checkout by Stripe</span></a>
+      <!-- Delete this "opening soon" line once the buttons above are turned on (remove hidden). -->
+      <p class="tip-soon"><b>The tip jar opens this week.</b> Venmo and card options are on the way.</p>
       <p class="small muted">Pick any amount. One time, never recurring.</p>
     </div>
   </div>
